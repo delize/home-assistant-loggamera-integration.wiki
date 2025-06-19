@@ -457,10 +457,10 @@ The Home Assistant integration implements comprehensive workarounds for these AP
 
 The integration includes comprehensive diagnostic tools to test these workarounds:
 
-- **[API Explorer](Diagnostic-Tools-Reference#4️⃣-api-explorer)**: Test specific endpoints and responses
-- **[Organization Mapper](Diagnostic-Tools-Reference#2️⃣-organization-infrastructure-mapper)**: Validate endpoint availability across devices
-- **[Sensor Mapping Validation](Diagnostic-Tools-Reference#7️⃣-sensor-mapping-validation)**: Test data normalization and type conversion
-- **[SSL Diagnostics](Diagnostic-Tools-Reference#15️⃣-tlsssl-diagnostic-script)**: Validate certificate handling
+- **[API Explorer](Diagnostic-Tools-Reference#4-api-explorer)**: Test specific endpoints and responses
+- **[Organization Mapper](Diagnostic-Tools-Reference#2-organization-infrastructure-mapper)**: Validate endpoint availability across devices
+- **[Sensor Mapping Validation](Diagnostic-Tools-Reference#7-sensor-mapping-validation)**: Test data normalization and type conversion
+- **[SSL Diagnostics](Diagnostic-Tools-Reference#15-tlsssl-diagnostic-script)**: Validate certificate handling
 
 ---
 
