@@ -18,6 +18,7 @@ This document catalogs known issues, inconsistencies, and undocumented behaviors
 | **[Data Types](#data-type-and-value-inconsistencies)** | Type conversion | ✅ Auto-conversion |
 | **[SSL/TLS Issues](#ssltls-certificate-issues)** | Connectivity | ✅ Certificate management |
 | **[Update Frequency](#update-frequency-limitations)** | Data freshness | ⚠️ Documented limitation |
+| **[Data Pull Issues](#data-pull-inconsistencies)** | Missing/empty data | 🔍 Under investigation |
 | **[Organization Access](#organization-access-patterns)** | Complex hierarchy | ✅ State management |
 | **[Error Handling](#error-handling-inconsistencies)** | Inconsistent errors | ✅ Error normalization |
 
@@ -284,6 +285,66 @@ self.session.verify = certifi.where()
 # Default optimized for PowerMeter update frequency
 DEFAULT_SCAN_INTERVAL = 1200  # 20 minutes
 ```
+
+## 📊 Data Pull Inconsistencies
+
+### Intermittent Missing or Empty Data
+
+**Issue**: Periodic instances where API endpoints return no data or empty responses despite devices being active and accessible.
+
+**Symptoms**:
+- API returns empty "Data" arrays when data should be present
+- Intermittent data gaps in otherwise functional device feeds
+- Affects different environments inconsistently (e.g., test vs production)
+- Timing patterns suggest potential server-side processing issues
+
+**Observed Patterns**:
+- **Time-based**: Often occurs during specific time windows (e.g., 4 AM processing cycles)
+- **Environment-specific**: May affect test environments while production remains stable
+- **Device-agnostic**: Can affect multiple device types simultaneously
+- **Temporary**: Usually resolves within normal update cycles (15-30 minutes)
+
+**Example Scenarios**:
+- Organization endpoint returns empty device lists when devices exist
+- Device endpoints return `{"Data": {"Values": []}}` despite recent activity
+- RawData endpoints intermittently unavailable for active devices
+
+**🔍 Current Investigation Status**: 
+- **Root cause analysis**: Ongoing investigation into API backend processing patterns
+- **Monitoring implementation**: Adding timestamp logging to identify specific failure windows
+- **Environment correlation**: Comparing test vs production environment behaviors
+- **Retry strategy evaluation**: Assessing optimal retry intervals for these scenarios
+
+**⚠️ Temporary Workarounds**:
+- Retry logic with exponential backoff already implemented
+- Circuit breaker prevents excessive retry attempts
+- Integration gracefully handles empty responses without crashing
+- Error logging captures instances for pattern analysis
+
+**Integration Response**:
+```python
+# Enhanced logging for data pull issue analysis
+if not data_values or len(data_values) == 0:
+    self._logger.warning(
+        "Empty data response for device %s at %s - investigating timing patterns",
+        device_id, 
+        datetime.now().isoformat()
+    )
+```
+
+**📈 Investigation Areas**:
+1. **API Server Processing**: Backend data aggregation timing and caching
+2. **Load Balancing**: Request routing consistency across API instances  
+3. **Database Sync**: Data consistency between API backend databases
+4. **Time Zone Handling**: UTC vs local time processing in API responses
+5. **Caching Layers**: API response caching invalidation patterns
+
+**Next Steps**:
+- Continued monitoring and data collection
+  - Have added extensive data logging for this issue
+- Correlation analysis with API vendor
+- Enhanced diagnostic tools for real-time detection
+- Potential API polling strategy adjustments based on findings
 
 ## 🏢 Organization Access Patterns
 
