@@ -10,16 +10,16 @@ This wiki provides detailed documentation, troubleshooting guides, and technical
 
 ### For Users
 - **[Installation and Setup](Installation-and-Setup)** - Installation and basic configuration
-- **[Device Support Guide](Device-Support-Guide)** - Supported devices and their sensors
-- **[Request Device Support](Request-New-Device-Support)** - Simple guide to get help with new devices
+- **[Supported Devices](Supported-Devices)** - Complete device and sensor reference
+- **[Device Help](Device-Help)** - Get support for device issues
 - **[Troubleshooting Guide](Troubleshooting-Guide)** - Common issues and solutions
 
 ### For Developers
 - **[Development Setup](Development-Setup)** - Pre-commit hooks and development environment
+- **[Adding Device Support](Adding-Device-Support)** - Technical guide for implementing new device support
 - **[API Reference](API-Issues-and-Workarounds)** - Known API issues and integration workarounds
 - **[Diagnostic Tools](Diagnostic-Tools-Reference)** - Comprehensive tooling for testing and debugging
 - **[Sensor Mappings](Sensor-Mappings-and-Architecture)** - How sensors are discovered and mapped
-- **[New Device Support (Technical)](New-Device-Support-Requests)** - Technical guide for adding device support
 
 ### Technical Reference
 - **[Integration Architecture](Integration-Architecture)** - How the integration works internally
@@ -58,18 +58,18 @@ This integration includes 25+ diagnostic tools for testing, debugging, and confi
 ```
 ├── User Guides
 │   ├── Installation and Setup
-│   ├── Device Support Guide
-│   ├── Configuration Examples
+│   ├── Supported Devices (Reference)
+│   ├── Device Help (Support Requests)
 │   └── Troubleshooting Guide
 ├── Developer Documentation
 │   ├── Development Setup
+│   ├── Adding Device Support
 │   ├── API Issues and Workarounds
-│   ├── Diagnostic Tools Reference
-│   └── Integration Architecture
+│   └── Diagnostic Tools Reference
 └── Technical Reference
     ├── Sensor Mappings and Architecture
-    ├── API Endpoints Reference
-    └── Error Handling and Retry Logic
+    ├── Integration Architecture
+    └── API Endpoints Reference
 ```
 
 ## 🆘 Getting Help
