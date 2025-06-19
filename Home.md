@@ -23,9 +23,9 @@ This wiki provides detailed documentation, troubleshooting guides, and technical
 - **[Sensor Mappings](Sensor-Mappings-and-Architecture)** - How sensors are discovered and mapped
 
 ### Technical Reference
-- **[Integration Architecture](Integration-Architecture)** - How the integration works internally
-- **[API Endpoints](API-Endpoints-Reference)** - Loggamera API endpoint documentation
-- **[Error Handling](Error-Handling-and-Retry-Logic)** - Retry logic and fault tolerance
+- **[API Issues and Workarounds](API-Issues-and-Workarounds)** - Known API limitations and integration solutions
+- **[Sensor Mappings and Architecture](Sensor-Mappings-and-Architecture)** - Technical implementation details
+- **[Diagnostic Tools Reference](Diagnostic-Tools-Reference)** - Comprehensive troubleshooting tools
 
 ## 🔧 Latest Features
 

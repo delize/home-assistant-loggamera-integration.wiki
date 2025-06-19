@@ -149,9 +149,12 @@ Complete reference of Loggamera devices supported by the Home Assistant integrat
 - **Parent Organization ID** - Hierarchy tracking
 - **Child Organization Count** - Child organizations
 - **Is Parent Organization** - Context boolean
-- **User Count** - Organization users
+- **User Count** - Organization users *(currently returns 0 - API field not available yet)*
+- **Member Count** - Organization members *(currently returns 0 - API field not available yet)*
 
 **Update Frequency**: Same as device scan interval
+
+**Note**: User Count and Member Count sensors are future-ready and will automatically display correct values when the Loggamera API provides user/member data in organization responses. Currently, these sensors return 0 as the API doesn't include user or member information in organization endpoints.
 
 ## 🔧 Sensor Configuration
 
