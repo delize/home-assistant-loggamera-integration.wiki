@@ -19,6 +19,8 @@ Complete reference of Loggamera devices supported by the Home Assistant integrat
 
 **Integration**: Full Home Assistant Energy dashboard compatibility
 
+![PowerMeter Example](assets/demo-screenshot-powermeter.png)
+
 ### Standard Sensors (Always Enabled)
 - **Total Energy Consumption** (kWh) - Cumulative energy
 - **Current Power Consumption** (kW) - Real-time usage  
@@ -38,6 +40,8 @@ Complete reference of Loggamera devices supported by the Home Assistant integrat
 
 **Integration**: Climate dashboard and automations
 
+![RoomSensor Example](assets/demo-screenshot-roomsensor.png)
+
 ### Standard Sensors (Always Enabled)
 - **Temperature** (°C) - Ambient temperature
 - **Relative Humidity** (%) - Air humidity
@@ -54,6 +58,8 @@ Complete reference of Loggamera devices supported by the Home Assistant integrat
 
 **Integration**: Utility monitoring and leak detection
 
+![WaterMeter Example](assets/demo-screenshot-watermeter.png)
+
 ### Standard Sensors (Always Enabled)
 - **Total Water Consumption** (m³) - Cumulative usage
 - **Water Used Since Midnight** (L) - Daily consumption
@@ -69,6 +75,8 @@ Complete reference of Loggamera devices supported by the Home Assistant integrat
 
 **Integration**: Energy dashboard for heating monitoring
 **Special**: RawData endpoint only (no dedicated API endpoint)
+
+![HeatMeter Example](assets/demo-screenshot-heatmeter.png)
 
 ### All Sensors via RawData (Enable Manually)
 - **Total Energy** (kWh) - Heating energy consumed

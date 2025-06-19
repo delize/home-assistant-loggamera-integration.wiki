@@ -11,6 +11,7 @@ This wiki provides detailed documentation, troubleshooting guides, and technical
 ### For Users
 - **[Installation and Setup](Installation-and-Setup)** - Installation and basic configuration
 - **[Supported Devices](Supported-Devices)** - Complete device and sensor reference
+- **[Screenshots](Screenshots)** - Visual examples of integration functionality
 - **[Device Help](Device-Help)** - Get support for device issues
 - **[Troubleshooting Guide](Troubleshooting-Guide)** - Common issues and solutions
 
