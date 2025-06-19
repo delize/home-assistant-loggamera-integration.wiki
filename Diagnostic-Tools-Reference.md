@@ -21,14 +21,14 @@ python tools/test_connection.py YOUR_API_KEY
 
 | Category | Tools | Purpose |
 |----------|-------|---------|
-| **[Core Diagnostics](#core-diagnostic-tools)** | 3 tools | Primary testing and infrastructure mapping |
-| **[API Testing](#api-testing-and-exploration-tools)** | 3 tools | Endpoint testing and exploration |
-| **[Sensor Mapping](#sensor-mapping-and-coverage-tools)** | 4 tools | Sensor coverage and mapping validation |
-| **[Device-Specific](#device-specific-testing-tools)** | 6 tools | PowerMeter, HeatMeter, and device analysis |
-| **[Integration](#integration-specific-testing-tools)** | 4 tools | Home Assistant integration testing |
-| **[Configuration](#home-assistant-configuration-tools)** | 1 tool | HA dashboard and config generation |
-| **[Network/SSL](#network-and-ssl-tools)** | 2 tools | Connectivity and certificate diagnostics |
-| **[Development](#development-and-maintenance-tools)** | 2 tools | Version management and maintenance |
+| **[Core Diagnostics](#-core-diagnostic-tools)** | 3 tools | Primary testing and infrastructure mapping |
+| **[API Testing](#-api-testing-and-exploration-tools)** | 3 tools | Endpoint testing and exploration |
+| **[Sensor Mapping](#-sensor-mapping-and-coverage-tools)** | 4 tools | Sensor coverage and mapping validation |
+| **[Device-Specific](#-device-specific-testing-tools)** | 6 tools | PowerMeter, HeatMeter, and device analysis |
+| **[Integration](#-integration-specific-testing-tools)** | 4 tools | Home Assistant integration testing |
+| **[Configuration](#-home-assistant-configuration-tools)** | 1 tool | HA dashboard and config generation |
+| **[Network/SSL](#-network-and-ssl-tools)** | 2 tools | Connectivity and certificate diagnostics |
+| **[Development](#️-development-and-maintenance-tools)** | 2 tools | Version management and maintenance |
 
 ## 🔧 Core Diagnostic Tools
 

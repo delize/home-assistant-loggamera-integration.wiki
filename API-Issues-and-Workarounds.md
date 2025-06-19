@@ -10,17 +10,17 @@ This document catalogs known issues, inconsistencies, and undocumented behaviors
 
 | Issue Category | Impact | Workaround Status |
 |----------------|--------|-------------------|
-| **[Spelling Errors](#spelling-and-naming-errors)** | Display names | ✅ Fixed in integration |
-| **[Missing Endpoints](#missing-api-endpoints)** | HeatMeter support | ✅ Fallback implemented |
-| **[Response Format](#response-format-inconsistencies)** | Error handling | ✅ Normalized in integration |
-| **[Authentication](#authentication-issues)** | Non-standard auth | ✅ Implemented correctly |
-| **[Endpoint Availability](#endpoint-availability-problems)** | Device support | ✅ Fallback mechanisms |
-| **[Data Types](#data-type-and-value-inconsistencies)** | Type conversion | ✅ Auto-conversion |
-| **[SSL/TLS Issues](#ssltls-certificate-issues)** | Connectivity | ✅ Certificate management |
-| **[Update Frequency](#update-frequency-limitations)** | Data freshness | ⚠️ Documented limitation |
-| **[Data Pull Issues](#data-pull-inconsistencies)** | Missing/empty data | 🔍 Under investigation |
-| **[Organization Access](#organization-access-patterns)** | Complex hierarchy | ✅ State management |
-| **[Error Handling](#error-handling-inconsistencies)** | Inconsistent errors | ✅ Error normalization |
+| **[Spelling Errors](#-spelling-and-naming-errors)** | Display names | ✅ Fixed in integration |
+| **[Missing Endpoints](#-missing-api-endpoints)** | HeatMeter support | ✅ Fallback implemented |
+| **[Response Format](#-response-format-inconsistencies)** | Error handling | ✅ Normalized in integration |
+| **[Authentication](#-authentication-issues)** | Non-standard auth | ✅ Implemented correctly |
+| **[Endpoint Availability](#-endpoint-availability-problems)** | Device support | ✅ Fallback mechanisms |
+| **[Data Types](#-data-type-and-value-inconsistencies)** | Type conversion | ✅ Auto-conversion |
+| **[SSL/TLS Issues](#-ssltls-certificate-issues)** | Connectivity | ✅ Certificate management |
+| **[Update Frequency](#️-update-frequency-limitations)** | Data freshness | ⚠️ Documented limitation |
+| **[Data Pull Issues](#-data-pull-inconsistencies)** | Missing/empty data | 🔍 Under investigation |
+| **[Organization Access](#-organization-access-patterns)** | Complex hierarchy | ✅ State management |
+| **[Error Handling](#️-error-handling-inconsistencies)** | Inconsistent errors | ✅ Error normalization |
 
 ## 🔤 Spelling and Naming Errors
 

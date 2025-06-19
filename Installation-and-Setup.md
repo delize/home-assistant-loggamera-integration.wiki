@@ -7,15 +7,15 @@ This guide covers installing and configuring the Loggamera integration in Home A
 ### Prerequisites
 - Home Assistant 2023.1 or later
 - HACS (Home Assistant Community Store) installed
-- Loggamera API key ([how to get one](#obtaining-api-key))
+- Loggamera API key ([how to get one](#-obtaining-api-key))
 
 ### Installation Methods
 
 | Method | Difficulty | Recommended For |
 |--------|------------|-----------------|
-| **[HACS Catalog](#hacs-catalog-installation)** | ⭐ Easy | Most users |
-| **[HACS Custom Repository](#hacs-custom-repository)** | ⭐⭐ Medium | Beta testing |
-| **[Manual Installation](#manual-installation)** | ⭐⭐⭐ Advanced | Developers |
+| **[HACS Catalog](#-hacs-catalog-installation)** | ⭐ Easy | Most users |
+| **[HACS Custom Repository](#-hacs-custom-repository)** | ⭐⭐ Medium | Beta testing |
+| **[Manual Installation](#-manual-installation)** | ⭐⭐⭐ Advanced | Developers |
 
 ## 📦 HACS Catalog Installation
 
@@ -212,7 +212,7 @@ energy:
 **Problem**: Can't find Loggamera in HACS search
 **Solutions**:
 - Ensure HACS is properly installed and updated
-- Try adding as [custom repository](#hacs-custom-repository)
+- Try adding as [custom repository](#-hacs-custom-repository)
 - Clear HACS cache and refresh
 
 #### SSL/TLS Certificate Errors
